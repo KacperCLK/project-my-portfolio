@@ -1,0 +1,37 @@
+.progressbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    $size: 100%;
+    $bar-width: calc($size * 0.25);
+
+    width: $size;
+    aspect-ratio: 1 / 1;
+
+    // Domyśny czarny kolor - jeżeli nie zdefiniowano w HTML (z DB)
+    background: conic-gradient(
+        $color-black var(--progress, 0),
+        $color-white 0%
+    );
+    ////
+
+    font-size: $font-size-m;
+    border-radius: 50%;
+    
+    transition: background 1s ease; /* 1s to czas animacji */
+    
+    &::after {
+        content: attr(aria-valuenow) "%";
+        display: grid;
+
+        width: calc(100% - $bar-width);
+        height: calc(100% - $bar-width);
+
+        background-color: $color-main-portfolio-3;
+        border-radius: inherit;
+        
+        aspect-ratio: 1 / 1;
+        place-items: center;
+    }
+}

@@ -1,0 +1,110 @@
+.offers {
+    display: flex;
+    align-items: center;
+
+    @media only screen and (max-width: $bp-small) {
+        &.appliq-tech{
+            .card__secondary {
+                order: -1;
+            }
+        }
+    }
+
+    .card__secondary {
+        grid-template-rows: auto auto auto auto max(5vh, 5rem);
+        gap: 2rem;
+    }
+
+    &__secondary-description {
+        text-align: justify;
+    }
+
+    &__photo-container {
+        display: flex;
+        align-items: center;
+
+        @media only screen and (max-width: $bp-medium) {
+            flex-direction: column;
+            justify-content: center;
+        } 
+
+        img {
+            height: 12rem;
+            width: auto;
+            margin-right: 3rem;
+            
+            @media only screen and (max-width: $bp-medium) {
+                height: 16rem;
+                margin-right: 0;
+            } 
+        }
+    }
+
+    &__offers-container {
+        display: grid;
+        grid-template-columns: repeat(2, 40%);
+        justify-content: space-between;    
+
+        @media only screen and (max-width: $bp-large) {
+            grid-template-columns: repeat(2, 45%);
+        } 
+
+        @media only screen and (max-width: $bp-medium) {
+            grid-template-columns: repeat(2, 47.5%);
+        } 
+        
+        @media only screen and (max-width: $bp-smallest) {
+            grid-template-columns: repeat(1, 80%);
+            justify-content: center;
+        } 
+    }
+
+    &__offer {
+        display: flex;
+        flex-direction: column;
+        gap: 2.4rem;
+
+        justify-content: center;
+        align-items: center;
+        height: 22rem;
+
+        margin: 2.5rem 0;
+        padding: 1rem;
+        
+        color: $color-main-portfolio-4;
+        border-radius: 20px;
+        
+        background-color: #fff;
+        box-shadow: 0 0 20px rgba($color: $color-main-portfolio-3, $alpha: 0.5);
+
+        transition: transform .2s ease;
+
+        @media only screen and (max-width: $bp-large) {
+            height: 20rem;
+        } 
+
+        @media only screen and (max-width: $bp-medium) {
+            height: 22.5rem;
+        } 
+
+        @media only screen and (max-width: $bp-small) {
+            height: 18rem;
+        } 
+
+        i {
+            font-size: $font-size-xl;
+            
+            @media only screen and (max-width: $bp-medium) {
+                font-size: $font-size-l;
+            } 
+        }
+
+        h5 {
+            text-align: center;
+        }
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}

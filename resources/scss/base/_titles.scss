@@ -1,0 +1,62 @@
+h1, h2, h3{
+    color: inherit;
+}
+
+h1 {
+    font-size: $font-size-xl;
+    font-weight: 600;
+     
+    @media only screen and (max-width: $bp-large) {
+        font-size: $font-size-l;
+    }        
+    @media only screen and (max-width: $bp-medium) {
+        font-size: $font-size-m-l;
+    }       
+    @media only screen and (max-width: $bp-smallest) {
+        font-size: $font-size-m;
+    }
+}
+
+h2 {
+    font-size: $font-size-l;
+    font-weight: 600;
+     
+    @media only screen and (max-width: $bp-large) {
+        font-size: $font-size-m-l;
+    }        
+    @media only screen and (max-width: $bp-medium) {
+        font-size: $font-size-m;
+    }       
+    @media only screen and (max-width: $bp-smallest) {
+        font-size: $font-size-s-m;
+    }
+}
+
+h3 {
+    font-size: $font-size-m;
+    font-weight: 600;
+     
+    @media only screen and (max-width: $bp-large) {
+        font-size: $font-size-m;
+    }        
+    @media only screen and (max-width: $bp-medium) {
+        font-size: $font-size-s-m;
+    }       
+}
+
+h4 {
+    font-size: $font-size-s-m;
+    font-weight: 500;
+
+    @media only screen and (max-width: $bp-large) {
+        font-size: $font-size-s;
+    }  
+    @media only screen and (max-width: $bp-smallest) {
+        font-size: $font-size-xs;
+    }   
+}
+
+h5 {
+    font-size: $font-size-xs;
+    font-weight: 400;
+}

@@ -1,0 +1,64 @@
+.portfolio {
+    color: $color-main-portfolio-3;
+    font-family: $main-font-OpenSans;
+    
+    .container {
+        width: 100vw;
+    }
+}
+
+.card {
+    display: flex;
+    
+    width: 100vw;
+    height: fit-content;
+    min-height: max(90vh, 10rem);
+    
+    margin: auto;
+    
+    @media only screen and (max-width: $bp-small) {
+        flex-direction: column;
+        min-height: 45vh;
+    } 
+
+    &__main,
+    &__secondary {
+        display: grid;
+        padding: 7.5vh 10vw; 
+        font-size: $font-size-s;
+
+        @media only screen and (max-width: $bp-largest) {        
+            padding: 5vh 5vw; 
+        }
+    
+        @media only screen and (max-width: $bp-medium) and (max-height: $bp-small){
+            font-size: $font-size-xs;
+        }
+    
+        @media only screen and (max-width: $bp-medium) {
+            font-size: $font-size-xs;
+        }
+    }
+
+    &__main {
+        width: 55vw;
+        background-color: $color-main-portfolio-2;
+        
+        @media only screen and (max-width: $bp-small) {
+            width: 100vw;
+        } 
+    }
+    
+    &__secondary {
+        width: 45vw;
+        background-color: $color-white;
+        
+        @media only screen and (max-width: $bp-small) {
+            width: 100vw;
+        } 
+    }
+
+    &__solo {
+        width: 100vw;
+    }
+}

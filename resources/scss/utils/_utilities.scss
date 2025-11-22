@@ -1,0 +1,118 @@
+// Margins
+.margin {
+    &-top {
+        &-xxs{
+            margin-top: 0.5rem;
+        }
+        &-xs {
+            margin-top: 1rem;
+        }
+        
+        &-s {
+            margin-top: 1.5rem;
+        }
+        
+        &-m {
+            margin-top: 2rem;
+        }
+        
+        &-l {
+            margin-top: 3rem;
+        }
+        
+        &-xl {
+            margin-top: 5rem;
+        }
+        
+        &-xxl {
+            margin-top: 8rem;
+        }
+    }
+
+    &-bottom {
+        &-xxs {
+            margin-bottom: 0.5rem;
+        }
+        
+        &-xs {
+            margin-bottom: 1rem;
+        }
+        
+        &-s {
+            margin-bottom: 1.5rem;
+        }
+        
+        &-m {
+            margin-bottom: 2rem;
+        }
+        
+        &-l {
+            margin-bottom: 3rem;
+        }
+        
+        &-xl {
+            margin-bottom: 5rem;
+        }
+        
+        &-xxl {
+            margin-bottom: 8rem;
+        }
+    }
+}
+
+// Thickness
+.thickness {
+    &-100{
+        font-weight: 100;
+    }
+
+    &-200 {
+        font-weight: 200;
+    }
+    
+    &-300 {
+        font-weight: 300;
+    }
+    
+    &-400 {
+        font-weight: 400;
+    }
+    
+    &-500 {
+        font-weight: 500;
+    }
+    
+    &-600 {
+        font-weight: 600;
+    }
+    
+    &-700 {
+        font-weight: 700;
+    }
+    
+    &-800 {
+        font-weight: 800;
+    }
+    
+    &-900 {
+        font-weight: 900;
+    }
+}
+
+// Italic
+.italic {
+    font-style: italic;
+}
+
+// Upercase
+.uppercase {
+    text-transform: uppercase;
+}
+
+// Photos
+.photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

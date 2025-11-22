@@ -1,0 +1,91 @@
+.about-me {
+    .card__main {
+        padding: 15.75vh 10vw;
+        grid-template-rows: 7.5vh 48vh 5vh;
+        background-color: $color-main-portfolio-1;
+        
+        @media only screen and (max-width: $bp-large) {
+            grid-template-rows: max(7.5vh, 10rem) auto max(5vh, 5rem);
+            padding: 15.75vh 5vw;
+        }
+        @media only screen and (max-width: $bp-small) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            padding: 5vh 5vw;
+        } 
+        @media only screen and (max-width: $bp-smallest) {
+            padding: 2vh 5vw;
+        } 
+    }
+
+    .card__secondary {
+        padding: 15.75vh 10vw;
+        grid-template-rows: max(38vh, 30rem) max(7.5vh, 4rem) max(10vh, 4rem) max(5vh, 5rem);
+        
+        justify-items: center;
+        text-align: center;
+        background-color: $color-main-portfolio-2;   
+
+        
+        @media only screen and (max-width: $bp-large) {
+            padding: 15.75vh 5vw;
+            grid-template-rows: max(30vh, 25rem) max(7.5vh, 4rem) 1fr max(5vh, 5rem);
+        }   
+        @media only screen and (max-width: $bp-small) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+            padding: 5vh 0;
+        } 
+        @media only screen and (max-width: $bp-smallest) {
+            padding: 2vh 0;
+        }
+    }
+
+    &__photo-container {
+        width: 30rem;
+        
+        @media only screen and (max-width: $bp-large) {
+            width: 22rem;
+        }
+        @media only screen and (max-width: $bp-small) {
+            width: 26rem;
+        }
+        @media only screen and (max-width: $bp-smallest) {
+            width: 20rem;
+        }
+    }
+
+    &__main-title {
+        align-self: center;
+    }
+
+    &__secondary-title {
+        @media only screen and (max-width: $bp-small) {
+            margin-top: 2rem;
+        }
+    }
+
+    &__main-description {
+        padding: 2vh 0;
+        text-align: justify;
+    }
+
+    &__link {
+        width: 20vw;
+
+        @media only screen and (max-width: $bp-small) {
+            display: flex;
+            width: 15rem;
+            margin-top: 2rem;
+
+            a {
+                padding: 1.2rem;
+            }
+        }
+    }
+
+}

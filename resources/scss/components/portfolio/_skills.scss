@@ -1,0 +1,112 @@
+.skills {
+    .card__solo {
+        padding: 10vh 15vw;
+        background-color: $color-main-portfolio-3;
+        color: white;      
+        
+        @media only screen and (max-width: $bp-largest) {
+            padding: 10vh 6vw;
+        } 
+        @media only screen and (max-width: $bp-smallest) {
+            padding: 2vh 0;
+        } 
+    }
+
+    &__main-title{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__container {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 3vh 2vw;
+        margin-top: 5vh;
+        
+        @media only screen and (max-width: $bp-largest) {
+            grid-template-columns: repeat(5, 1fr);
+        } 
+        @media only screen and (max-width: $bp-medium) {
+            grid-template-columns: repeat(4, 1fr);
+        } 
+        @media only screen and (max-width: $bp-small) {
+            grid-template-columns: repeat(2, 1fr);
+        } 
+        @media only screen and (max-width: $bp-smallest) {
+            margin-top: 2vh;
+        } 
+    }
+
+    &__skill {
+        display: grid;
+        grid-template-rows: auto 6rem auto;
+        justify-self: center;
+        justify-content: center;
+        
+        width: 100%;
+        margin-bottom: 2rem;
+        
+        border-radius: 5px;
+        color: $color-white;
+            
+        @media only screen and (max-width: $bp-largest) {
+            grid-template-rows: 14.5vw 6rem auto;
+        } 
+        @media only screen and (max-width: $bp-medium) {
+            grid-template-rows: 18vw 6rem auto;
+        } 
+        @media only screen and (max-width: $bp-small) {
+            grid-template-rows: 33vw 6rem auto;
+        } 
+        @media only screen and (max-width: $bp-smallest) {
+            grid-template-rows: 40vw 3.5rem auto;
+        } 
+        
+        .progressbar {
+            width: 8vw;
+            margin: auto;
+            font-weight: 400;
+            
+            transition: transform .2s ease;
+            &:hover {
+                transform: scale(1.05);
+                cursor: pointer;
+            }
+            
+            @media only screen and (max-width: $bp-largest) {
+                width: 12.5vw;
+            } 
+            @media only screen and (max-width: $bp-medium) {
+                width: 16vw;
+            } 
+            @media only screen and (max-width: $bp-small) {
+                width: 32vw;
+            } 
+            @media only screen and (max-width: $bp-smallest) {
+                width: 40vw;
+            } 
+        }
+        
+        h4 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: 100%;
+            
+            font-weight: 600;
+        }
+        
+        p {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            font-size: $font-size-xs;
+            
+            @media only screen and (max-width: $bp-smallest) {
+            } 
+        }
+    }
+}

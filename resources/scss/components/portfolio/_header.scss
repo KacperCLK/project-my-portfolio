@@ -1,0 +1,24 @@
+.header {
+    display: flex;
+    position: sticky;
+    align-items: center;
+    justify-content: space-between;
+
+    height: max(10vh, 6rem);
+    padding: 0 15vw;
+    top: 0;
+    z-index: 10;
+    
+    box-shadow: 0px 0px 10px 1px rgba($color: $color-black, $alpha: .4);
+    background-color: $color-main-portfolio-2;
+    font-size: $font-size-s;
+
+                        
+    @media only screen and (max-width: $bp-small) {
+        height: 8vh;
+    }
+    @media only screen and (max-width: $bp-smallest) {
+        padding: 0 5vw;
+        font-size: $font-size-xs;
+    }
+}

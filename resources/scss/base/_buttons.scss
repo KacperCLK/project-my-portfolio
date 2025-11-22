@@ -1,0 +1,27 @@
+.button {
+    border: none;
+    background-color: inherit;
+    font-size: inherit;
+    font-family: inherit;
+    
+    &--main {
+        display: flex;
+
+        height: 100%;
+        width: 100%;
+        
+        justify-content: center;
+        align-items: center;
+
+        background-color: $color-main-portfolio-3;
+        color: $color-white;
+        font-weight: 600;
+
+        transition: all .2s ease;
+        cursor: pointer;
+        
+        &:hover {
+            background-color: $color-main-portfolio-3-dark;
+        }
+    }
+}

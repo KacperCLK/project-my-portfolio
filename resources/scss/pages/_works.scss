@@ -1,0 +1,62 @@
+.works {
+    color: $color-main-portfolio-3;
+    font-family: $main-font-OpenSans;    
+    width: 100vw;
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 80vw;
+        
+        margin: 4vh auto;
+        gap: 4vh 2vw;
+        
+        @media only screen and (max-width: $bp-largest) {
+            width: 96vw;
+        }
+
+        @media only screen and (max-width: $bp-large) {
+            width: 80vw;
+            grid-template-columns: repeat(1, 1fr);
+        } 
+
+        @media only screen and (max-width: $bp-medium) {
+            width: 90vw;
+        }
+
+        @media only screen and (min-width: $bp-large) {
+            & .work-card:nth-child(4n-1),
+            & .work-card:nth-child(4n) {
+                grid-template-columns: 45% 55%;
+
+                .work-card__img-container {
+                    grid-column: 2;
+                }
+            }
+        } 
+
+        @media only screen and (max-width: $bp-large) {
+            & .work-card:nth-child(2n) {
+                grid-template-columns: 45% 55%;
+    
+                .work-card__img-container {
+                    grid-column: 2;
+                }
+            }
+        } 
+
+        @media only screen and (max-width: $bp-smallest) {
+            & .work-card:nth-child(2n) {
+                .work-card__img-container {
+                    grid-column: 1;
+                }
+            }
+
+            & .work-card:nth-child(2n-1) {
+                .work-card__img-container {
+                    grid-column: 2;
+                }
+            }
+        } 
+    }
+}

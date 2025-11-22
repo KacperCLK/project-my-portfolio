@@ -1,0 +1,37 @@
+.contact-me {
+    .card__secondary,
+    .card__main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    &__info {
+        display: grid;
+        grid-template-rows: 30vh auto;
+        height: fit-content;
+        text-align: center;
+    }
+
+    &__description{
+        display: flex;
+        flex-direction: column;
+        gap: 2vh;
+
+        height: fit-content;
+        
+        justify-content: center;
+        font-size: $font-size-s;
+
+        p {
+            margin: .5rem;
+        }
+    }
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 25vh;
+    }
+}

@@ -1,0 +1,51 @@
+.blog {
+    .card__main {
+        @media only screen and (max-width: $bp-small) {
+            order: 2;
+        }
+    }
+    
+    &__sample-article {
+        position: relative;
+
+        display: grid;
+        grid-template-rows: auto auto 1fr max(5vh, 4rem);
+        gap: 2vh;
+
+        iframe {
+            height: 80vh;
+            width: 100%;
+        }
+    }
+
+    &__main-link {
+        height: 100%;
+        width: 100%;
+    }
+
+    .card__secondary {
+        display: flex;
+        flex-direction: column;
+        
+        @media only screen and (max-width: $bp-small) {
+            order: 1;
+            gap: 2vh;
+        }
+    }
+
+    &__main-description,
+    &__secondary-description {
+        text-align: justify;
+    }
+
+    &__secondary-description {
+        margin: max(1vh, 2rem) 0;
+    }
+    
+    &__secondary-link {
+        height: max(5vh, 4rem);
+        width: 15vw;
+        margin-top: auto;
+        width: 100%;
+    }
+}
